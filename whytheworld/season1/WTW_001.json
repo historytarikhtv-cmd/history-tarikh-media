@@ -1,0 +1,76 @@
+{
+ "part": 1,
+ "channel": "Why The World",
+ "series": "Weird Borders",
+ "title": "Why does this town need a passport to reach school?",
+ "version": 2,
+ "lines": [
+  {
+   "t": "Imagine showing your passport just to get to school."
+  },
+  {
+   "t": "Twice on the way there. Twice on the way home. Every single day."
+  },
+  {
+   "t": "This is Point Roberts, Washington. It's part of the United States. But you can't drive here from the United States."
+  },
+  {
+   "t": "It hangs off the bottom of a Canadian peninsula. About five square miles of America, with water on three sides, and Canada on the fourth."
+  },
+  {
+   "t": "So how did this happen? In 1846, Britain and the United States were arguing over who owned the Pacific Northwest."
+  },
+  {
+   "t": "They settled it with a ruler. The border would follow the 49th parallel, from the Rocky Mountains all the way to the sea."
+  },
+  {
+   "t": "From far away, it looked clean and simple. But down here, the line clipped the tip of a little peninsula."
+  },
+  {
+   "t": "That tip fell just south of the 49th parallel. So it became American, stranded on the wrong side of the border."
+  },
+  {
+   "t": "At first, almost nobody lived there. Then in the 1890s, settlers from Iceland arrived to fish and farm. By 1900, about half the town was Icelandic."
+  },
+  {
+   "t": "Today, around a thousand people live here all year. In summer, thousands more arrive, most of them from Vancouver."
+  },
+  {
+   "t": "Canadians own most of the homes. The gas stations price fuel in litres. And the town's water is piped in from Canada."
+  },
+  {
+   "t": "The tiny local school only teaches the youngest kids. Older students ride a bus for about forty minutes, out through Canada, and back into the US at Blaine."
+  },
+  {
+   "t": "That's two border inspections on the way there. And two more on the way home."
+  },
+  {
+   "t": "Then, in March 2020, the pandemic closed the border."
+  },
+  {
+   "t": "Point Roberts was trapped. The road through Canada was shut, and the population dropped to around eight hundred."
+  },
+  {
+   "t": "To reach the rest of America, residents had to take a boat. A ferry, twice a week, about two hours each way."
+  },
+  {
+   "t": "Businesses closed. Families were split apart. All because of a line drawn in 1846."
+  },
+  {
+   "t": "And Point Roberts isn't the only place like this. Far to the east, a piece of Minnesota has the exact same problem."
+  },
+  {
+   "t": "But that's a story for another map. Because here, the line was drawn straight. And the coast wasn't."
+  }
+ ],
+ "sources": [
+  "Wikipedia/Global News: water bought from Greater Vancouver Water District under 1987 agreement",
+  "All Point Bulletin / Icelandic Roots: Icelanders arrived 1894; about half the town Icelandic by 1900",
+  "CityNews 1130 (2020): ~75% of properties owned by Canadians; CBC: at least half",
+  "CBC/KUOW: gas priced per litre",
+  "KUOW 2020: 40-minute drive, two border inspections each way; year-round pop. ~1,100-1,300",
+  "LA Times via Yahoo: border closed 21 March 2020; population fell to ~800; ferry twice a week, two hours each way",
+  "Oregon Treaty 1846, 49th parallel"
+ ],
+ "words": 364
+}
