@@ -1,0 +1,81 @@
+{
+ "series": "Time & Lines",
+ "title": "Why does China have only one time zone?",
+ "lines": [
+  {
+   "t": "Imagine the sun rising at ten in the morning. And setting near midnight."
+  },
+  {
+   "t": "In one corner of China, that's normal."
+  },
+  {
+   "t": "This is China. From east to west, it's about as wide as the lower forty-eight United States."
+  },
+  {
+   "t": "Based on the sun, a country this wide would naturally cover about five time zones."
+  },
+  {
+   "t": "The United States, across a similar width, uses four main ones."
+  },
+  {
+   "t": "But China uses one. The whole country runs on Beijing time."
+  },
+  {
+   "t": "It's been that way since 1949. When the People's Republic was founded, the government put the entire country on a single clock."
+  },
+  {
+   "t": "China hadn't always been like this. In 1912, the young Republic of China set up five time zones, with names like Kunlun and Changbai."
+  },
+  {
+   "t": "The idea was unity. One nation, one time. And for trains, flights, banks and television, one clock is simple."
+  },
+  {
+   "t": "But the sun doesn't care about politics. Out here in the far west, in Xinjiang, Beijing time is way off."
+  },
+  {
+   "t": "In winter, the sun can rise around ten in the morning. In summer, it can set close to midnight."
+  },
+  {
+   "t": "So many people in Xinjiang quietly use their own local time, two hours behind Beijing."
+  },
+  {
+   "t": "In Kashgar, around three in the afternoon Beijing time, the sun is only just reaching its highest point in the sky."
+  },
+  {
+   "t": "Shops, schools and offices sometimes list two times. Visitors have to ask which clock someone means."
+  },
+  {
+   "t": "Near the western border, there's an even stranger moment."
+  },
+  {
+   "t": "Step from China into Afghanistan at the remote Wakhjir Pass, and the clock jumps back three and a half hours."
+  },
+  {
+   "t": "That's one of the biggest time jumps across any land border in the world."
+  },
+  {
+   "t": "China is not alone. India also uses a single time zone, across its own wide country."
+  },
+  {
+   "t": "But no country stretches one clock across as much of the planet as China."
+  },
+  {
+   "t": "One country. About five time zones of daylight."
+  },
+  {
+   "t": "And one clock for all of it."
+  }
+ ],
+ "sources": [
+  "China single time zone since 1949 (Britannica)",
+  "Xinjiang unofficial UTC+6 'Urumqi time' (NYT, BBC)",
+  "China-Afghanistan border: UTC+8 to UTC+4:30 = 3.5h difference (timeanddate.com)",
+  "India single time zone UTC+5:30",
+  "1912 five time zones of Republic of China (Kunlun, Sinkiang-Tibet, Kansu-Szechuan, Chungyuan, Changpai)",
+  "Kashgar 76E: solar noon ~15:00 Beijing time"
+ ],
+ "part": 6,
+ "channel": "Why The World",
+ "version": 2,
+ "words": 318
+}
