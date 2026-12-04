@@ -1,0 +1,77 @@
+{
+ "series": "Choke Points",
+ "title": "Why does one strait control the world's oil?",
+ "lines": [
+  {
+   "t": "What if a fifth of the world's oil had to squeeze through a gap just twenty-one miles wide?"
+  },
+  {
+   "t": "It does. Every single day."
+  },
+  {
+   "t": "This is the Strait of Hormuz. A narrow stretch of sea between Iran to the north, and Oman to the south."
+  },
+  {
+   "t": "On a map it looks small. But it may be the most important waterway on the planet."
+  },
+  {
+   "t": "Behind it lies the Persian Gulf. Around its shores sit some of the largest oil and gas fields on Earth."
+  },
+  {
+   "t": "Saudi Arabia. Iraq. Kuwait. Iran. Qatar. The United Arab Emirates. All of them ship energy out through the Gulf."
+  },
+  {
+   "t": "And there is only one way out to the open ocean: through Hormuz."
+  },
+  {
+   "t": "At its narrowest, the strait is about twenty-one miles wide."
+  },
+  {
+   "t": "But giant tankers can't use all of it. They follow shipping lanes, each only about two miles wide, one going in, and one coming out."
+  },
+  {
+   "t": "Every day, around twenty million barrels of oil pass through here. That's roughly a fifth of all the oil the world uses."
+  },
+  {
+   "t": "It's also one of the world's busiest routes for liquefied natural gas, much of it from Qatar."
+  },
+  {
+   "t": "Most of it heads east, to China, India, Japan and South Korea. Some goes west, to Europe."
+  },
+  {
+   "t": "So when tension rises in this region, oil traders around the world watch this spot closely."
+  },
+  {
+   "t": "Even the threat of trouble here can push up fuel prices on the other side of the planet."
+  },
+  {
+   "t": "In the 1980s, during the war between Iran and Iraq, tankers in the Gulf were attacked. Navies began escorting ships through the strait."
+  },
+  {
+   "t": "Because of that risk, some countries have built pipelines to bypass Hormuz."
+  },
+  {
+   "t": "Saudi Arabia can pump oil across the desert to the Red Sea. The UAE has a pipeline to a port outside the strait, at Fujairah."
+  },
+  {
+   "t": "But those pipelines can only carry part of the oil. Most of it still has to sail through this one narrow channel."
+  },
+  {
+   "t": "One narrow door to the ocean."
+  },
+  {
+   "t": "And a huge share of the world's energy has to fit through it."
+  }
+ ],
+ "sources": [
+  "US EIA World Oil Transit Chokepoints: ~20-21 million b/d in 2022-2024 (~20% of global liquids consumption); 21 miles; 2-mile lanes",
+  "Qatar LNG via Hormuz (EIA)",
+  "Tanker War 1984-88, Operation Earnest Will escorts",
+  "Saudi East-West pipeline to Yanbu; UAE ADCOP to Fujairah (EIA)",
+  "Hook uses 21 miles (EIA)"
+ ],
+ "part": 15,
+ "channel": "Why The World",
+ "version": 2,
+ "words": 339
+}
