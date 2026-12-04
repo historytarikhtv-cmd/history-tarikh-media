@@ -1,0 +1,76 @@
+{
+ "series": "Map Lies",
+ "title": "Why is Greenland not as big as Africa?",
+ "lines": [
+  {
+   "t": "Look at this map. Greenland and Africa. Which one is bigger?"
+  },
+  {
+   "t": "Most people say they look the same. They are not even close."
+  },
+  {
+   "t": "This is the map almost everyone grew up with. On it, Greenland looks as big as Africa."
+  },
+  {
+   "t": "In reality, Africa is about fourteen times bigger than Greenland."
+  },
+  {
+   "t": "So why does the map lie? It's called the Mercator projection, created in 1569 by a Flemish mapmaker, Gerardus Mercator."
+  },
+  {
+   "t": "He made it for sailors. On his map, a straight line is a constant compass bearing. You could plot a course with a ruler."
+  },
+  {
+   "t": "That was revolutionary. But there's a catch. You can't flatten a round Earth without stretching something."
+  },
+  {
+   "t": "Mercator kept the shapes and angles right, and paid for it with size. The further you go from the equator, the bigger things look."
+  },
+  {
+   "t": "Near the poles, the stretch gets extreme. Greenland, way up north, gets blown up enormously."
+  },
+  {
+   "t": "Now watch what happens when we slide Greenland down to the equator, at its true size."
+  },
+  {
+   "t": "It shrinks. Dramatically. Suddenly it looks tiny next to Africa."
+  },
+  {
+   "t": "Africa is so big that you could fit the United States, China, India, and most of Europe inside it, with room left over."
+  },
+  {
+   "t": "The same trick fools us everywhere. Russia looks gigantic. Canada looks huge. Alaska looks almost as big as the lower forty-eight."
+  },
+  {
+   "t": "Meanwhile countries near the equator, like Brazil, Indonesia and the Congo, look much smaller than they really are."
+  },
+  {
+   "t": "So why do we still use it? Because for navigation, and for online maps where you zoom into streets, Mercator works beautifully."
+  },
+  {
+   "t": "Other maps keep the true sizes, but bend the shapes instead. Every flat map has to give something up."
+  },
+  {
+   "t": "The Gall-Peters map, for example, shows Africa at its true size, long and stretched. In 2017, Boston's public schools started using it in classrooms."
+  },
+  {
+   "t": "So the next time you look at a world map, remember: the shapes may be right, but the sizes are lying."
+  },
+  {
+   "t": "Greenland is big. But it's nowhere near Africa."
+  },
+  {
+   "t": "Greenland didn't lie. The map did."
+  }
+ ],
+ "sources": [
+  "CIA World Factbook: Greenland 2.17M km2; Africa ~30.4M km2",
+  "Mercator projection 1569 (Britannica)",
+  "Boston Public Schools adopt Gall-Peters, March 2017 (Guardian)",
+  "Kai Krause 'True Size of Africa' (US, China, India, much of Europe fit)"
+ ],
+ "part": 5,
+ "channel": "Why The World",
+ "version": 2,
+ "words": 337
+}
