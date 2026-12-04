@@ -1,0 +1,80 @@
+{
+ "series": "Time & Lines",
+ "title": "Why is Nepal 15 minutes off everyone else?",
+ "lines": [
+  {
+   "t": "When it's noon in London, what time is it in Nepal? Not five. Not five thirty."
+  },
+  {
+   "t": "It's five forty-five. And there's a reason."
+  },
+  {
+   "t": "This is Nepal. Squeezed between India and China, home to Mount Everest, and eight of the ten highest mountains on Earth."
+  },
+  {
+   "t": "Most of the world sets its clocks in whole hours, compared to London. New York is five hours behind. Tokyo is nine hours ahead."
+  },
+  {
+   "t": "A few countries use half hours. India, for example, runs five and a half hours ahead of London."
+  },
+  {
+   "t": "But Nepal does something almost nobody else does. It's five hours and forty-five minutes ahead."
+  },
+  {
+   "t": "So why? The answer is the sun."
+  },
+  {
+   "t": "Time zones were meant to follow the sun. Every fifteen degrees of longitude is roughly one hour of sunlight."
+  },
+  {
+   "t": "Nepal decided its clocks should match its own sky. So it chose its own meridian, a line of longitude running near a mountain called Gauri Shankar, east of Kathmandu."
+  },
+  {
+   "t": "That line sits at about eighty-six and a quarter degrees east. Divide by fifteen, and you get five hours and forty-five minutes."
+  },
+  {
+   "t": "So in Nepal, noon on the clock is close to when the sun actually stands highest over the country."
+  },
+  {
+   "t": "Nepal adopted this time in 1986. Before that, it ran on a slightly different local time."
+  },
+  {
+   "t": "It also gives Nepal something it values: its own identity, separate from its giant neighbour India."
+  },
+  {
+   "t": "Cross the border from India into Nepal, and you set your watch forward exactly fifteen minutes."
+  },
+  {
+   "t": "Cross into China, to the north, and the jump is two hours and fifteen minutes, because China runs on Beijing time."
+  },
+  {
+   "t": "For travellers, it's a small puzzle. Flight schedules and phone clocks have to handle that strange fifteen-minute step."
+  },
+  {
+   "t": "And in the high Himalaya, the sun really does rule daily life. Farmers, monks and climbers rise and rest by the light."
+  },
+  {
+   "t": "Nepal isn't completely alone. A small part of New Zealand, the Chatham Islands, also uses a forty-five minute offset."
+  },
+  {
+   "t": "But Nepal is the only whole country that does."
+  },
+  {
+   "t": "A small country, between two giants, setting its clocks by its own mountains."
+  },
+  {
+   "t": "Even if the number looks strange."
+  }
+ ],
+ "sources": [
+  "Nepal Standard Time UTC+5:45 based on 86.25E (timeanddate.com); adopted 1986",
+  "India UTC+5:30",
+  "China UTC+8 \u2192 2h15m difference",
+  "Chatham Islands UTC+12:45",
+  "Nepal has 8 of the 10 highest peaks"
+ ],
+ "part": 19,
+ "channel": "Why The World",
+ "version": 2,
+ "words": 353
+}
