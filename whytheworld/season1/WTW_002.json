@@ -1,0 +1,74 @@
+{
+ "series": "Map Lies",
+ "title": "Why is Detroit NORTH of Canada?",
+ "lines": [
+  {
+   "t": "Quick question. You leave Detroit and drive straight south. Which country do you reach first?"
+  },
+  {
+   "t": "Not Mexico. Not Ohio. You drive straight into Canada."
+  },
+  {
+   "t": "This is Detroit, Michigan. One of America's most famous cities. And it sits right on the border with Canada."
+  },
+  {
+   "t": "Most of us picture Canada as the country on top. Everything Canadian is north. Everything American is south."
+  },
+  {
+   "t": "But look closer. Here, the Detroit River doesn't run east to west. It runs from north to south, and it bends."
+  },
+  {
+   "t": "Detroit sits on one side of the river. On the other side is the Canadian city of Windsor, Ontario."
+  },
+  {
+   "t": "And because of that bend, a big part of Windsor sits directly south of downtown Detroit."
+  },
+  {
+   "t": "So if you stand in downtown Detroit and look south, you are looking straight at Canada."
+  },
+  {
+   "t": "Drive across the Ambassador Bridge, or through the tunnel under the river, and you are heading south, into another country."
+  },
+  {
+   "t": "Why is the border here at all? In 1783, the treaty that ended the American Revolution ran the line through the middle of the Great Lakes, and the rivers between them."
+  },
+  {
+   "t": "Lake Huron. The Saint Clair River. Lake Saint Clair. The Detroit River. Lake Erie. The border follows the water the whole way down."
+  },
+  {
+   "t": "And that puts a big piece of Canada deep inside the American map. It's called the Ontario Peninsula."
+  },
+  {
+   "t": "Its southern tip, Point Pelee, is Canada's southernmost mainland point. It sits about as far south as the northern border of California."
+  },
+  {
+   "t": "Even Toronto, Canada's biggest city, is further south than Portland, Oregon."
+  },
+  {
+   "t": "And this little river is one of the most important borders on Earth. The Ambassador Bridge is one of the busiest trade crossings in North America."
+  },
+  {
+   "t": "Car parts can cross this river several times, back and forth, before a single car is finished."
+  },
+  {
+   "t": "So Detroit and Windsor aren't stacked north and south like the map in your head. They sit side by side, with Canada underneath."
+  },
+  {
+   "t": "Next time someone tells you Canada is up north, just ask them one thing."
+  },
+  {
+   "t": "North of where? Because on this river, Canada is the one down south."
+  }
+ ],
+ "sources": [
+  "Windsor, Ontario lies south of Detroit across the Detroit River (Britannica)",
+  "Treaty of Paris 1783: boundary through Great Lakes and connecting waters",
+  "Parks Canada: Point Pelee, Canada's southernmost mainland point, ~41.9N",
+  "Ambassador Bridge among busiest North American border crossings (Detroit International Bridge Co.)",
+  "Toronto 43.65N vs Portland OR 45.52N"
+ ],
+ "part": 2,
+ "channel": "Why The World",
+ "version": 2,
+ "words": 351
+}
